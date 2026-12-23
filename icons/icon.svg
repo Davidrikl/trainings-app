@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Trainingsbuch">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a84ff"/>
+      <stop offset="100%" stop-color="#0058c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="21"/>
+  <rect x="125" y="239" width="262" height="34" rx="17" fill="#ffffff"/>
+  <rect x="164" y="177" width="35" height="158" rx="12" fill="#ffffff"/>
+  <rect x="313" y="177" width="35" height="158" rx="12" fill="#ffffff"/>
+  <rect x="129" y="201" width="27" height="110" rx="10" fill="#ffffff"/>
+  <rect x="356" y="201" width="27" height="110" rx="10" fill="#ffffff"/>
+</svg>
